@@ -2,8 +2,6 @@
 
 Interactive Power BI dashboard analyzing 4 years of retail sales data to identify profitability drivers and optimization opportunities.
 
-![Dashboard Preview](Screenshots/dashboard-main.png)
-
 ## 🎯 Project Overview
 
 This project analyzes 9,994 retail transactions across 4 years (2014-2017) to uncover sales trends, profitability patterns, and strategic opportunities for a superstore business.
@@ -85,7 +83,7 @@ This project analyzes 9,994 retail transactions across 4 years (2014-2017) to un
 1. Download Power BI Desktop from [Microsoft's website](https://powerbi.microsoft.com/desktop/)
 2. Clone this repository:
 ```bash
-   git clone https://github.com/YOUR-USERNAME/superstore-powerbi-dashboard.git
+  [ git clone https://github.com/YOUR-USERNAME/superstore-powerbi-dashboard.git](https://anishjoelsamuelmani-dotcom.github.io/Superstore-PowerBI-Analytics/)
 ```
 3. Open `Superstore_Dashboard_v1.pbix` in Power BI Desktop
 4. Explore the interactive dashboard!
@@ -93,17 +91,6 @@ This project analyzes 9,994 retail transactions across 4 years (2014-2017) to un
 ### Alternative (No Installation):
 - View the PDF version in the `Dashboard` folder
 - Check `Screenshots` folder for visual previews
-
-## 📸 Screenshots
-
-### Executive Dashboard
-![Executive Dashboard](Screenshots/dashboard-main.png)
-
-### Key Insights
-![Insights View](Screenshots/dashboard-insights.png)
-
-### Data Model
-![Data Model](Screenshots/data-model.png)
 
 ## 💡 Key Learnings
 
@@ -145,182 +132,17 @@ Dataset: Publicly available sample data
 
 **Anish Joel Samuel Mani**  
 MSc Business Analytics Student  
-[LinkedIn](https://linkedin.com/in/YOUR-PROFILE) | [Portfolio](https://your-portfolio.com) | [Email](mailto:your.email@example.com)
+[LinkedIn] www.linkedin.com/in/anishjoel | [Portfolio] https://anishjoelsamuelmani-dotcom.github.io/My-portfolio/ | [Email] anishjoelsamuelmani@gmail.com
 
 ## 🤝 Connect With Me
 
 Found this project interesting? Let's connect!
-- 💼 [LinkedIn](https://linkedin.com/in/YOUR-PROFILE)
-- 📧 Email: your.email@example.com
-- 🌐 Portfolio: your-portfolio.com
+- 💼 [LinkedIn] (www.linkedin.com/in/anishjoel)
+- 📧 Email: anishjoelsamuelmani@gmail.com
+- 🌐 Portfolio: https://anishjoelsamuelmani-dotcom.github.io/My-portfolio/
 
 ## ⭐ Acknowledgments
 
 - Sample dataset from Tableau/Power BI community
 - Inspiration from real-world business analytics challenges
 - Power BI community for technical guidance
-
----
-
-**⭐ If you found this project helpful, please consider starring the repository!**
-
-Last Updated: February 2026
-```
-
----
-
-### **B. Create .gitignore File**
-
-Create a file called **".gitignore"** (no extension, just .gitignore)
-
-**Paste this content:**
-```
-# Power BI temporary files
-*.tmp
-~$*.pbix
-*.pbix~
-
-# Windows files
-Thumbs.db
-desktop.ini
-
-# Mac files
-.DS_Store
-
-# Backup files
-*.bak
-*.backup
-
-# Large video files (optional - remove if you want to upload videos)
-*.mp4
-*.mov
-*.avi
-
-# Personal notes
-notes.txt
-todo.txt
-```
-
-This prevents unnecessary files from being uploaded.
-
----
-
-## **STEP 5: Create Repository on GitHub** (5 minutes)
-
-### **Using GitHub Desktop:**
-
-1. **Open GitHub Desktop**
-2. Click **"File"** → **"New Repository"**
-3. Fill in details:
-   - **Name:** `superstore-powerbi-dashboard`
-   - **Description:** "Interactive Power BI dashboard analyzing retail sales data - MSc Business Analytics project"
-   - **Local Path:** Choose where your project folder is
-   - **Initialize with README:** ✅ Check this (or use the README.md you created)
-   - **Git Ignore:** None (you created custom .gitignore)
-   - **License:** None (or MIT if you want)
-4. Click **"Create Repository"**
-
-✅ **Local repository created!**
-
----
-
-## **STEP 6: Add Your Files** (5 minutes)
-
-1. **Copy all your project files** into the repository folder that was just created
-
-2. **In GitHub Desktop**, you'll see all files listed
-
-3. **Review the files** - make sure:
-   - ✅ README.md is there
-   - ✅ .pbix file is there
-   - ✅ Screenshots are there
-   - ✅ No personal/sensitive data
-   - ✅ File sizes are reasonable
-
-4. **Commit the files:**
-   - In bottom-left, see "Summary" field
-   - Type: `Initial commit - Superstore Analytics Dashboard`
-   - Description (optional): "Added Power BI dashboard, documentation, and screenshots"
-   - Click **"Commit to main"**
-
-✅ **Files committed locally!**
-
----
-
-## **STEP 7: Publish to GitHub** (2 minutes)
-
-1. Click **"Publish repository"** button (top right)
-
-2. In the dialog:
-   - ✅ Keep code private: **UNCHECK** (make it public for portfolio)
-   - Organization: None
-   - Description: Auto-filled
-   - Click **"Publish Repository"**
-
-3. Wait 10-30 seconds...
-
-4. **Success!** Your project is now on GitHub!
-
-✅ **Published to GitHub!**
-
----
-
-## **STEP 8: View Your Repository Online** (1 minute)
-
-1. In GitHub Desktop, click **"Repository"** → **"View on GitHub"**
-
-2. Your browser opens to your GitHub repository!
-
-3. **You should see:**
-   - Your README.md displayed nicely
-   - All your folders and files
-   - Professional-looking project page
-
-✅ **Live on GitHub!**
-
----
-
-## **STEP 9: Enhance Your Repository** (10 minutes)
-
-### **Add Topics/Tags:**
-
-1. On your GitHub repository page
-2. Click ⚙️ next to "About"
-3. Add topics:
-   - `power-bi`
-   - `data-analytics`
-   - `business-intelligence`
-   - `dashboard`
-   - `data-visualization`
-   - `dax`
-   - `retail-analytics`
-   - `msc-project`
-4. Save changes
-
-### **Add Repository Description:**
-
-In the "About" section, add:
-```
-Interactive Power BI sales analytics dashboard - MSc Business Analytics portfolio project
-```
-
-### **Add Website:**
-
-Link to your portfolio or LinkedIn
-
-✅ **Repository enhanced!**
-
----
-
-# PART 2: 🌐 **PORTFOLIO WEBSITE INTEGRATION**
-
-## **OPTION A: Add to LinkedIn** (Easiest - 5 minutes)
-
-### **Method 1: Featured Section**
-
-1. Go to your **LinkedIn Profile**
-2. Scroll to **"Featured"** section
-3. Click **"+ Add"** → **"Link"**
-4. Paste your GitHub repository URL:
-```
-   https://github.com/YOUR-USERNAME/superstore-powerbi-dashboard
